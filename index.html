@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olga Denesiak — Senior QA Engineer</title>
+<meta name="description" content="Senior QA Engineer, ISTQB certified. 7+ years in manual, API and web testing across TravelTech, SaaS, E-commerce and iGaming.">
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card: #ffffff;
+    --text: #1d1f23;
+    --muted: #5d6470;
+    --line: #e4e4df;
+    --accent: #0f766e;
+    --accent-soft: #e6f2f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417;
+      --card: #1a1d21;
+      --text: #e9eaec;
+      --muted: #9aa1ab;
+      --line: #2a2e34;
+      --accent: #4fd1c0;
+      --accent-soft: #17302d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .logo { font-weight: 700; color: var(--text); }
+  nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; font-size: 14px; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+  header { padding: 72px 0 48px; }
+  .hero { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+  .avatar {
+    width: 104px; height: 104px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: grid; place-items: center;
+    font-size: 36px; font-weight: 700; letter-spacing: 1px; flex-shrink: 0;
+  }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 6px; }
+  .role { font-size: 19px; color: var(--muted); margin: 0 0 14px; }
+  .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 13px; padding: 4px 12px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); font-weight: 600;
+  }
+  .cta { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 10px 20px; border-radius: 8px;
+    font-weight: 600; font-size: 15px; border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { text-decoration: none; opacity: .9; }
+  .btn.ghost:hover { text-decoration: none; background: var(--accent-soft); }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); margin: 0 0 24px; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-top: 28px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .stat b { display: block; font-size: 28px; color: var(--accent); }
+  .stat span { font-size: 14px; color: var(--muted); }
+
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ""; position: absolute; left: 6px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .job { position: relative; margin-bottom: 32px; }
+  .job::before {
+    content: ""; position: absolute; left: -28px; top: 8px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--card); border: 3px solid var(--accent);
+  }
+  .job h3 { margin: 0; font-size: 18px; }
+  .job .meta { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+  .job .company { color: var(--text); font-weight: 600; }
+  .job ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+  .job .sub { margin-top: 14px; }
+  .now { font-size: 12px; background: var(--accent); color: #fff; padding: 1px 8px; border-radius: 999px; margin-left: 6px; vertical-align: middle; }
+
+  .skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .skill-group h4 { margin: 0 0 10px; font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { font-size: 13px; padding: 5px 12px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); }
+
+  .certs { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+  .cert { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .cert.featured { border-color: var(--accent); }
+  .cert b { display: block; font-size: 15px; line-height: 1.35; }
+  .cert span { font-size: 13px; color: var(--muted); }
+
+  .edu { display: grid; gap: 12px; }
+  .edu div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .edu span { color: var(--muted); font-size: 14px; }
+
+  footer { padding: 40px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; text-align: center; }
+
+  @media (max-width: 600px) {
+    nav ul { display: none; }
+    h1 { font-size: 32px; }
+    header { padding: 48px 0 32px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Olga Denesiak</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <header>
+    <div class="hero">
+      <div class="avatar" aria-hidden="true">OD</div>
+      <div>
+        <h1>Olga Denesiak</h1>
+        <p class="role">Senior QA Engineer · Ukraine · Remote</p>
+        <div class="badges">
+          <span class="badge">ISTQB CTFL</span>
+          <span class="badge">7+ years</span>
+          <span class="badge">API &amp; Web Testing</span>
+          <span class="badge">Expanding into Automation</span>
+        </div>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/olga-denesiak-a96802186/" target="_blank" rel="noopener">LinkedIn profile</a>
+      <a class="btn ghost" href="#experience">See experience</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>Senior QA Engineer with 7+ years of experience in manual testing of web applications. Strong in test strategy, Agile, back-end testing, CI/CD pipelines and cross-functional collaboration. I have led QA initiatives, improved release quality and reduced production defects.</p>
+    <p>As the sole QA engineer on projects, I owned feature quality end to end and contributed to a <strong>76% increase in user actions</strong> on the platform through feature validation and release support.</p>
+    <p>Domains: TravelTech, SaaS, E-commerce and iGaming. I actively use AI-powered tools to improve test design, coverage, defect analysis and QA workflows.</p>
+    <div class="stats">
+      <div class="stat"><b>7+</b><span>years in QA</span></div>
+      <div class="stat"><b>76%</b><span>growth in user actions after validated releases</span></div>
+      <div class="stat"><b>5</b><span>QA engineers led as QA Lead</span></div>
+      <div class="stat"><b>4</b><span>business domains</span></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+
+      <div class="job">
+        <h3>Quality Assurance Engineer <span class="now">Now</span></h3>
+        <p class="meta"><span class="company">UPSTARS</span> · Sep 2026 – Present · Remote</p>
+      </div>
+
+      <div class="job">
+        <h3>Quality Assurance Engineer</h3>
+        <p class="meta"><span class="company">Enjoy Gaming</span> · Mar 2025 – Aug 2026 · Remote</p>
+        <ul>
+          <li>Manual testing of user stories and complex test scenarios</li>
+          <li>API testing with Postman and Swagger</li>
+          <li>Creating, maintaining and reviewing test cases and QA documentation</li>
+          <li>Analysing automated test results and supporting automation workflows</li>
+          <li>Onboarding and mentoring new QA team members</li>
+          <li>Running demo sessions for newly released features</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Senior Quality Assurance Engineer</h3>
+        <p class="meta"><span class="company">Intech</span> · Jun 2024 – Mar 2025 · Dubai, UAE · Remote</p>
+        <ul>
+          <li>Manual testing of stories and test scenarios</li>
+          <li>API testing in Postman / Swagger</li>
+          <li>Creating and reviewing test cases</li>
+          <li>Writing automated UI and API tests with Cypress</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Senior QA Engineer · QA Engineer</h3>
+        <p class="meta"><span class="company">Caspio</span> · Nov 2021 – Feb 2024 · 2 yrs 4 mos</p>
+        <ul>
+          <li>Manual testing of stories and scenarios, mostly back end</li>
+          <li>Building Postman API collections; API testing in Postman / Swagger</li>
+          <li>Preparing test scenarios for automation; running autotests and analysing results</li>
+          <li>Testing reports and progress tracking; sharing knowledge with QA interns</li>
+          <li>Preparing and presenting demos; AWS</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>QA Engineer</h3>
+        <p class="meta"><span class="company">Astound Commerce</span> · Mar 2021 – Nov 2021 · Vinnytsia, Ukraine</p>
+        <ul>
+          <li>Sub-leading the QA side of the team</li>
+          <li>Sprint estimation and scope planning</li>
+          <li>Test design and execution</li>
+          <li>Client demos; onboarding newcomers</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Quality Assurance Lead · QA Engineer</h3>
+        <p class="meta"><span class="company">Pillar – Solid Offshore</span> · Jan 2019 – Feb 2021 · 2 yrs 2 mos</p>
+        <ul>
+          <li>Led a team of 5 QA engineers: estimates, prioritisation, progress reporting</li>
+          <li>Developed and reviewed test cases; prepared test data and environments</li>
+          <li>Functional, regression, performance and API testing (back end)</li>
+          <li>Ran automated suites and analysed results</li>
+          <li>Worked with SQL and NoSQL databases, Jira and Confluence</li>
+          <li>Tools: Postman, RabbitMQ, DBeaver, MongoDB, Jenkins, FileZilla</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h4>Testing</h4>
+        <div class="chips">
+          <span class="chip">Manual testing</span><span class="chip">Test strategy</span><span class="chip">Test design</span>
+          <span class="chip">Functional &amp; regression</span><span class="chip">Back-end testing</span><span class="chip">Web &amp; mobile</span>
+          <span class="chip">Vulnerability assessment</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>API &amp; Data</h4>
+        <div class="chips">
+          <span class="chip">API testing</span><span class="chip">REST</span><span class="chip">GraphQL</span><span class="chip">gRPC</span>
+          <span class="chip">Postman</span><span class="chip">Swagger</span><span class="chip">SQL</span><span class="chip">MongoDB</span><span class="chip">RabbitMQ</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Automation &amp; Performance</h4>
+        <div class="chips">
+          <span class="chip">Cypress</span><span class="chip">CI/CD</span><span class="chip">Jenkins</span>
+          <span class="chip">JMeter</span><span class="chip">Load testing</span><span class="chip">AWS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>AI in QA &amp; Process</h4>
+        <div class="chips">
+          <span class="chip">GitHub Copilot</span><span class="chip">ChatGPT for QA</span><span class="chip">AI chatbot testing</span><span class="chip">n8n</span>
+          <span class="chip">Agile / Scrum</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Mentoring</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="certs">
+      <div class="cert featured"><b>ISTQB Certified Tester Foundation Level</b><span>ASTQB · Nov 2026</span></div>
+      <div class="cert"><b>Introduction to Generative AI</b><span>Google · Aug 2026</span></div>
+      <div class="cert"><b>AI Chatbot Testing for QA: Build a Complete Test Strategy</b><span>Udemy · Aug 2026</span></div>
+      <div class="cert"><b>AI Tools for Testing</b><span>Robot_dreams · Aug 2026</span></div>
+      <div class="cert"><b>AI Software Testing: ChatGPT &amp; GitHub Copilot for QA</b><span>Udemy · May 2026</span></div>
+      <div class="cert"><b>Performance Testing Foundations</b><span>Udemy · Dec 2025</span></div>
+      <div class="cert"><b>Vulnerability Assessment and Penetration Testing (VAPT)</b><span>Udemy · Dec 2025</span></div>
+      <div class="cert"><b>Automated Software Testing with Cypress</b><span>Udemy · Jan 2025</span></div>
+      <div class="cert"><b>REST API vs GraphQL vs gRPC — The Complete Guide</b><span>Udemy · Dec 2024</span></div>
+      <div class="cert"><b>JMeter: Performance and Load Testing</b><span>LinkedIn Learning · Apr 2023</span></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><b>Master's degree, Applied Mathematics</b><br><span>Donetsk National University · 2019 – 2021</span></div>
+      <div><b>Bachelor's degree, Applied Mathematics</b><br><span>Donetsk National University · 2015 – 2019</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to new opportunities in QA. The best way to reach me is LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/olga-denesiak-a96802186/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Olga Denesiak</div>
+</footer>
+
+</body>
+</html>
